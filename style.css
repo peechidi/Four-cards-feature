@@ -1,0 +1,103 @@
+@font-face {
+    font-family: 'Poppins';
+    src: url(../Poppins/Poppins-Black.ttf);
+}
+
+.red {
+    border-top: 4px solid hsl(0, 78%, 62%);
+} 
+.cyan {
+    border-top: 4px solid hsl(180, 62%, 55%);
+}
+.orange {
+    border-top: 4px solid hsl(34, 97%, 64%);
+}
+.blue {
+    border-top: 4px solid hsl(212, 86%, 64%);
+}
+
+.ai {
+    margin-bottom: 2rem;
+}
+.powered {
+    font-weight: 600;
+}
+.reliable-text {
+    font-weight: 400;
+}
+
+body {
+    background-color: whitesmoke;
+    font-family: 'Poppins' sans-serif, 'Times New Roman', Times, serif;
+    min-height: 100vh;
+    font-size: 15px;
+}
+
+.page-heading h1,
+.page-heading h2,
+.page-heading p {
+    text-align: center;
+}
+
+.main {
+    /* min-height: 100vh; */
+    /* background-color: chocolate; */
+    display: grid;
+    place-items: center;
+}
+
+.four-cards {
+    display: flex;
+    gap: 2rem;
+}
+.card-one {
+    align-self: center;
+}
+.card {
+    background-color: white;
+    padding: 2rem;
+    border-radius: 8px;
+  
+    position: relative; /* allows icon positioning */
+    min-height: 220px;  /* gives space for text + icon */
+  
+    box-shadow: 0 10px 20px rgba(0, 0, 0, 0.08);
+  }
+
+  .card h2 {
+    margin-bottom: 0.75rem;
+  }
+  
+  .card p {
+    margin: 0;
+    line-height: 1.6;
+    color: hsl(229, 6%, 66%);
+  }
+
+  .card img {
+    position: absolute;
+    bottom: 2rem;
+    right: 2rem;
+  }
+
+.card-two {
+    display: flex;
+    flex-direction: column;
+    gap: 2rem;
+}
+.subcard-one,
+.subcard-two {
+    background-color: white;
+}
+
+
+@media (max-width: 768px) {
+    .four-cards {
+        display: flex;
+        flex-direction: column;
+    }
+    .card-one {
+        align-self: stretch;
+    }
+}
+
